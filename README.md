@@ -8,7 +8,7 @@
   <a href="https://sohaibanjum.my-style.in/">
     <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-sohaibanjum.my--style.in-0284C7?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Live Portfolio" />
   </a>
-  <a href="https://github.com/SOHAIB65309?tab=repositories">
+  <a href="https://github.com/sohaib-anjum?tab=repositories">
     <img src="https://img.shields.io/badge/REPOSITORIES-Explore_Code-111827?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="Repositories" />
   </a>
   <a href="https://sohaibanjum.my-style.in/#contact">
@@ -89,12 +89,12 @@
 ### 📈 Activity & Metrics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SOHAIB65309&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F8FAFC&icon_color=38BDF8&text_color=CBD5E1&ring_color=38BDF8" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOHAIB65309&layout=compact&hide_border=true&bg_color=0D1117&title_color=F8FAFC&text_color=CBD5E1&langs_count=6" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=sohaib-anjum&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F8FAFC&icon_color=38BDF8&text_color=CBD5E1&ring_color=38BDF8" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohaib-anjum&layout=compact&hide_border=true&bg_color=0D1117&title_color=F8FAFC&text_color=CBD5E1&langs_count=6" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SOHAIB65309/SOHAIB65309/output/github-contribution-grid-snake-dark.svg?v=2" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/sohaib-anjum/sohaib-anjum/output/github-contribution-grid-snake-dark.svg?v=2" alt="Contribution Snake" />
 </div>
