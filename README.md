@@ -20,8 +20,15 @@
 
 <!-- Dynamic Typing Sub-bar -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+multi-tenant+SaaS+%26+enterprise+ERP+platforms;Crafting+offline-first+desktop+POS+%26+realtime+systems;Turning+complex+workflows+into+clean%2C+fast+products" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Software+Engineer+building+for+the+AI+era;Engineering+AI-native+SaaS+%26+LLM+integrations;Building+multi-tenant+SaaS+%26+enterprise+ERP+platforms;Turning+complex+workflows+into+clean%2C+fast+products" alt="Typing animation" />
 </div>
+
+<p align="center">
+  Hi, I'm <b>Sohaib Anjum</b>, a <b>Software Engineer</b> in Karachi and Lead Full-Stack Engineer at
+  <a href="https://dotgix.com/about/">Dotgix Technologies</a>. I engineer AI-native SaaS platforms, LLM integrations,
+  ERP systems and full-stack web apps with Laravel, React, TypeScript and Python.
+  <br><a href="https://sohaibanjum.my-style.in/"><b>Portfolio &amp; case studies</b></a> · <a href="https://www.linkedin.com/in/sohaib-anjum-80184a266/">LinkedIn</a>
+</p>
 
 ---
 
@@ -31,9 +38,25 @@
 
 | Focus Area | What I Build | Core Technologies |
 | :--- | :--- | :--- |
-| **Enterprise & Manufacturing** | Multi-tenant ERP workflows, real-time tracking, and role-based operations (**IndusStream ERP**) | `Laravel` `React` `Inertia.js` `Redis` `Pusher` |
+| **Enterprise & Manufacturing** | Multi-tenant ERP workflows, real-time tracking, and role-based operations ([**IndusStream ERP**](https://sohaibanjum.my-style.in/projects/indusstream-garment-erp)) | `Laravel` `React` `Inertia.js` `Redis` `Pusher` |
 | **Commerce & POS Systems** | Offline-capable desktop point-of-sale, station sync, and web/mobile SaaS (**Sufra Bites**) | `Laravel` `Electron` `SQLite` `TypeScript` `Expo` |
+| **AI Engineering** | LLM-generated insights checked by a Z3 SMT solver before they are shown ([**Smart AI Dashboard**](https://sohaibanjum.my-style.in/projects/smart-ai-dashboard)) | `Google Gemini API` `Python` `Z3` `Laravel` `React` |
 | **Applied Engineering & AI** | Desktop telemetry tools, data workflows, and computer-vision / ML prototypes | `Python` `Electron` `React` `Tailwind CSS` |
+
+### 📂 Featured Case Studies
+
+| Project | What it is |
+| :--- | :--- |
+| [Smart AI Dashboard](https://sohaibanjum.my-style.in/projects/smart-ai-dashboard) | Multi-tenant BI dashboard: Gemini drafts the insights, a Z3 solver verifies every number |
+| [Indusstream: Garment Manufacturing ERP](https://sohaibanjum.my-style.in/projects/indusstream-garment-erp) | One ERP from merchandising to shipment, with executive dashboards and a shop-floor kiosk |
+| [Bank Management System](https://sohaibanjum.my-style.in/projects/bank-management-system) | Transfers, loans and EMI payments inside database transactions, with role-based workspaces |
+| [ShopEase: MERN E-Commerce](https://sohaibanjum.my-style.in/projects/shopease-mern-ecommerce) | Storefront and admin with JWT auth, cart, wishlist and Stripe Checkout |
+| [Developer Portfolio & Admin CMS](https://sohaibanjum.my-style.in/projects/developer-portfolio-cms) | This portfolio: WebGL particle field, owner-only CMS, JSON-LD and an atomic FTP deploy |
+| [Delphi Cost Estimation Tool](https://sohaibanjum.my-style.in/projects/delphi-cost-estimation-tool) | Runs Delphi-method estimation rounds and charts where the experts disagree |
+
+### ✍️ Writing
+
+- [FinTech & SaaS Architecture for UAE Startups: ADGM, DIFC Compliance & Payment Gateways](https://dotgix.com/blog/fintech-saas-architecture-uae-adgm-difc-compliance/) (Dotgix blog)
 
 ---
 
